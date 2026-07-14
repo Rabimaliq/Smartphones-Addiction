@@ -4,8 +4,8 @@ import pickle
 import numpy as np
 
 # Set up page configurations
-st.set_page_config(page_title="Screen Addiction Predictor", page_icon="📱", layout="centered")
-st.title("📱 Screen Addiction Risk Predictor")
+st.set_page_config(page_title="Smartphone Addiction Predictor", page_icon="📱", layout="centered")
+st.title("📱 SmartPhone Addiction Risk Predictor")
 st.write("Enter your habits below to see if your screen usage patterns suggest an addiction risk.")
 
 # 1. Load the saved model and columns safely
