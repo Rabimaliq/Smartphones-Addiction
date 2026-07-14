@@ -2,8 +2,6 @@
 
 An end-to-end Machine Learning web application that predicts user screen addiction risk based on daily digital habits, demographic data, and lifestyle factors. The project features a predictive backend powered by a **Random Forest Classifier** and an interactive user interface built with **Streamlit**.
 
----
-
 **Live App Link:** [(https://smartphones-addiction.streamlit.app/]
 
 ## 📊 Model Performance & Metrics
@@ -28,8 +26,6 @@ The model was trained on 5,625 samples and validated on an independent test set 
 * **False Positives (Incorrectly flagged as Addicted):** 45
 * **False Negatives (Missed Addiction cases):** 70
 
----
-
 ## 🔍 Feature Importance (Key Drivers)
 
 A feature importance analysis reveals that **social media usage** and **overall screen time** are the overwhelming driving forces behind the model's predictions, while demographic traits like gender and age have minor direct impacts.
@@ -50,8 +46,6 @@ A feature importance analysis reveals that **social media usage** and **overall 
 | 12 | `gender_Male` | 0.33% |
 | 13 | `gender_Other` | 0.31% |
 | 14 | `gender_Female` | 0.25% |
-
----
 
 ## 🛠️ Tech Stack & Methods
 * **Data Processing:** `pandas`, `numpy` (Ordinal mapping, One-Hot encoding for nominal categories)
