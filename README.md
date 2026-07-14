@@ -1,8 +1,10 @@
 # 📱 Smartphone Screen Addiction Predictor
 
 An end-to-end Machine Learning web application that predicts user screen addiction risk based on daily digital habits, demographic data, and lifestyle factors. The project features a predictive backend powered by a **Random Forest Classifier** and an interactive user interface built with **Streamlit**.
-Live App Link: [(https://smartphones-addiction.streamlit.app/]
+
 ---
+
+**Live App Link:** [(https://smartphones-addiction.streamlit.app/]
 
 ## 📊 Model Performance & Metrics
 
