@@ -41,7 +41,7 @@ with col2:
     app_opens = st.number_input("App Opens per Day", min_value=0, value=40)
     weekend_screen = st.slider("Weekend Screen Time (Hours)", 0.0, 24.0, 5.0)
     stress_level = st.selectbox("Stress Level", options=["Low", "Medium", "High"])
-    academic_work_impact = st.selectbox("Academic / Work Impact", options=["Low", "Medium", "High"])
+    academic_work_impact = st.selectbox("Academic / Work Impact", options=["Yes", "No"])
     addiction_level = st.selectbox("Self-Assessed Addiction Level", options=["Low", "Medium", "High"])
 
 # 3. Process inputs when user clicks button
