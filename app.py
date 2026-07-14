@@ -85,3 +85,15 @@ if st.button("Predict Addiction Risk", type="primary"):
         st.error(f"⚠️ **High Risk of Screen Addiction** (Confidence: {probabilities[1]*100:.1f}%)")
     else:
         st.success(f"✅ **Low Risk of Screen Addiction** (Confidence: {probabilities[0]*100:.1f}%)")
+
+
+# 5. Visual Footer Credit
+st.markdown("---")  # Adds a clean horizontal divider line
+st.markdown(
+    """
+    <div style="text-align: center; color: #7f8c8d; font-size: 14px; padding-top: 10px;">
+        Created by: <strong>Rabimalik</strong>
+    </div>
+    """,
+    unsafe_allow_html=True
+)
